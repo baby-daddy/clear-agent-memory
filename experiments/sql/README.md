@@ -6,9 +6,10 @@ For the performance and cost analysis, the runner records task success, query re
 
 ## Prepare the environment
 
-Run these commands from `experiments/sql` with Python 3.10 or newer and SQLite support.
+From the repository root, enter the SQL directory. Run the remaining commands there with Python 3.10 or newer and SQLite support.
 
 ```sh
+cd experiments/sql
 python -m pip install -r requirements.txt
 mkdir -p data
 curl -fL https://raw.githubusercontent.com/princeton-nlp/intercode/master/data/sql/spider/ic_spider_dev.json -o data/ic_spider_dev.json

@@ -9,3 +9,9 @@ This directory contains the analysis code for the paper’s performance, interac
 | Presentation of experimental results | Draws the performance, cost, implicit-stall and rank plots from aggregate data. [Plotting code](plot_figures.py) |
 
 The [reported aggregates](reported/) contain the values transcribed from the manuscript. The task summarizer takes a complete task-level export as input. For CLEAR’s per-run results, use the outputs described in the [ALFWorld](../experiments/alfworld/README.md), [WebShop](../experiments/webshop/README.md) and [InterCodeSQL](../experiments/sql/README.md) guides.
+
+From the repository root, run the rank analysis on the bundled aggregates using the Python standard library:
+
+```sh
+python3 analysis/rank_tests.py --out results/ranks
+```

@@ -18,7 +18,8 @@ For live runs, use a Python 3.12 environment on Linux or WSL. Load your model cr
 
 ```sh
 python -m pip install -r experiments/alfworld/requirements.txt
-export ALFWORLD_DATA="$HOME/.cache/alfworld"
+export ALFWORLD_DATA="$PWD/local-data/alfworld"
+mkdir -p "$ALFWORLD_DATA"
 alfworld-download
 ```
 
