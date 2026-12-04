@@ -1,0 +1,68 @@
+{
+  "configurations": {
+    "P0": {
+      "evidence": "semantic",
+      "comparative": true,
+      "verification": "C0"
+    },
+    "PA": {
+      "evidence": "text",
+      "comparative": true,
+      "verification": "C0"
+    },
+    "PB": {
+      "evidence": "semantic",
+      "comparative": false,
+      "verification": "C0"
+    },
+    "PC": {
+      "evidence": "semantic",
+      "comparative": true,
+      "verification": "C1"
+    }
+  },
+  "paper_configurations": {
+    "L111": [
+      true,
+      true,
+      true
+    ],
+    "L000": [
+      false,
+      false,
+      false
+    ],
+    "L011": [
+      false,
+      true,
+      true
+    ],
+    "L101": [
+      true,
+      false,
+      true
+    ],
+    "L110": [
+      true,
+      true,
+      false
+    ]
+  },
+  "budget_tokens": 212000,
+  "request_limit": 114,
+  "tokenizer_framing": 6,
+  "request_settings": {
+    "model": "gpt-5-mini",
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    },
+    "max_completion_tokens": 4096,
+    "reasoning_effort": "minimal"
+  },
+  "expected_snapshot": "gpt-5-mini-2025-08-07",
+  "max_physical_steps": 60,
+  "max_total_interactions": 120,
+  "environment_seed": 1401,
+  "run_id": 1
+}

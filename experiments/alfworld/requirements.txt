@@ -1,0 +1,8 @@
+alfworld
+PyYAML
+tqdm
+termcolor
+openai==2.53.0
+httpx==0.28.1
+httpcore==1.0.9
+tiktoken

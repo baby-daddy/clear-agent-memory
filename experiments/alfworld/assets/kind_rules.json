@@ -1,0 +1,38 @@
+{
+  "pick_and_place": [
+    "MUST begin with a look action to locate visible objects and their support surfaces before planning any movement.",
+    "MUST systematically search likely storage locations by checking open surfaces first and then opening drawers, cabinets, and appliances to inspect inside when the item is not visible.",
+    "MUST close any container you opened after checking it, and MUST open any closed destination container or appliance before attempting to move an item into it.",
+    "MUST confirm you are holding the correct item before navigating to the destination and verify the item is placed on the intended surface after the move."
+  ],
+  "pick_clean_then_place": [
+    "MUST systematically search likely storage locations and common surfaces, opening any closed containers or appliances encountered and taking the target object immediately when it becomes visible.",
+    "MUST pick up the target object before attempting cleaning and perform the cleaning action while holding it at an appropriate cleaning station.",
+    "MUST open the destination container or appliance before placement and keep it open, then confirm you are holding the cleaned object before executing the move into the destination.",
+    "MUST close the destination container after placement when the task requires the container to be closed for successful completion."
+  ],
+  "pick_heat_then_place": [
+    "MUST start with a look-around and then systematically inspect likely storage and appliance containers by opening any closed containers to find the target, closing each container after checking.",
+    "MUST pick the target object into your hand before using any heating appliance and heat the held object with that appliance rather than attempting indirect heating.",
+    "MUST open or clear the intended destination (container or surface) before carrying a heated object there, and explicitly perform a put action to place the heated object onto or into the destination.",
+    "MUST remember where the object was found and prefer returning the heated object to that same suitable storage unless the task specifies a different destination, verifying there is available space before placing."
+  ],
+  "pick_cool_then_place": [
+    "MUST pick up the target object from its current surface before using any cooling action.",
+    "MUST begin with a LOOK to get an overview and then systematically visit likely containers and appliances, opening each to inspect contents and closing it after inspection.",
+    "MUST perform the cool action on the held object rather than cooling remote objects, and open the cooling appliance only when you need to inspect its contents.",
+    "MUST, once the object reports as cooled, carry the held object to the specified destination surface and execute a move or place action to set it down."
+  ],
+  "look_at_obj": [
+    "MUST move to the referenced furniture or covering object mentioned in the instruction before using look so you inspect the correct surface and vantage point rather than scanning unrelated areas.",
+    "MUST activate nearby light sources when inspecting dim areas or items described as under or beside a lamp, because illumination commonly reveals objects that are not initially visible.",
+    "MUST open closable containers and remove or pick up any objects that may be occluding a surface spot, then re-look or inspect the exposed area to reveal hidden items.",
+    "MUST pick up movable target items when their details are unclear or they are described relative to a lamp, bring them near an illuminated surface, use the light, and then perform the final look to obtain clear observations."
+  ],
+  "pick_two_obj": [
+    "MUST begin by visually scanning the environment and then systematically visit likely flat and storage surfaces to locate target objects rather than searching randomly.",
+    "MUST check your inventory before collecting more, and if you cannot carry multiple items at once, free your hands by placing carried items into an appropriate open receptacle or by moving them to the destination before collecting additional items.",
+    "MUST open and inspect closed containers or drawers to find available space before attempting to place items inside, and close any container you opened once you finish using it.",
+    "MUST verify after each take or move action that the item is in your inventory or on the expected surface/container before continuing, and only finish when the destination actually contains the required items."
+  ]
+}

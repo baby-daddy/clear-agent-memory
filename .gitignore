@@ -1,0 +1,35 @@
+# Credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+.api_env
+*.pem
+*.key
+*.p12
+credentials.json
+secrets.json
+
+# External datasets and generated experiment output
+/local-data/
+/data/
+memory_db.jsonl
+results/
+runs/
+logs/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.events.jsonl
+
+# Local Python environments and editor files
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+.DS_Store
+.idea/
+.vscode/

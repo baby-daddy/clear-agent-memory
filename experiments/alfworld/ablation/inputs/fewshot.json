@@ -1,0 +1,1176 @@
+{
+  "examples": {
+    "pick_and_place": [
+      {
+        "goal": "put some cloth on countertop.",
+        "kind": "pick_and_place",
+        "object": "cloth",
+        "receptacle": "countertop",
+        "subtasks": [
+          "take cloth",
+          "go to countertop",
+          "put cloth on countertop"
+        ],
+        "insight": "I MUST follow the order: go to source -> take cloth from source -> go to countertop -> move cloth to countertop",
+        "rule": {
+          "tool": "",
+          "precondition": "",
+          "forbidden": [],
+          "sequence": [
+            "go to source",
+            "take cloth from source",
+            "go to countertop",
+            "move cloth to countertop"
+          ]
+        },
+        "trajectory": [
+          {
+            "subtask": "take cloth",
+            "action": "go to drawer 1",
+            "observation": "You arrive at drawer 1. On the drawer 1, you see a cloth 2."
+          },
+          {
+            "subtask": "take cloth",
+            "action": "take cloth 2 from drawer 1",
+            "observation": "You pick up the cloth 2 from the drawer 1."
+          },
+          {
+            "subtask": "go to countertop",
+            "action": "go to countertop 1",
+            "observation": "You arrive at countertop 1. On the countertop 1, you see a candle 2, a dishsponge 2, a sink 1, a soapbottle 2, a spraybottle 3, and a spraybottle 2."
+          },
+          {
+            "subtask": "put cloth on countertop",
+            "action": "move cloth 2 to countertop 1",
+            "observation": "You move the cloth 2 to the countertop 1."
+          }
+        ],
+        "success": 1,
+        "steps": 4,
+        "quality": 0.9917,
+        "source": "agent",
+        "source_split": "train",
+        "task_name": "pick_and_place_simple-Cloth-None-CounterTop-414/trial_T20190909_064959_475757"
+      },
+      {
+        "goal": "put a bread in microwave.",
+        "kind": "pick_and_place",
+        "object": "bread",
+        "receptacle": "microwave",
+        "subtasks": [
+          "take bread",
+          "go to microwave",
+          "heat bread with microwave",
+          "open microwave",
+          "put bread in microwave",
+          "close microwave"
+        ],
+        "insight": "I MUST follow the order: pick up bread -> open microwave -> move bread to microwave; use the microwave for the state change; open microwave; never do: place item into closed microwave",
+        "rule": {
+          "tool": "microwave",
+          "precondition": "open microwave",
+          "forbidden": [
+            "place item into closed microwave"
+          ],
+          "sequence": [
+            "pick up bread",
+            "open microwave",
+            "move bread to microwave"
+          ]
+        },
+        "trajectory": [
+          {
+            "subtask": "take bread",
+            "action": "go to countertop 1",
+            "observation": "You arrive at countertop 1. On the countertop 1, you see a bowl 1, a bread 1, a butterknife 2, a cup 1, a dishsponge 2, a fork 2, a pan 1, a plate 1, a soapbottle 2, a spoon 1, and a winebottle 2."
+          },
+          {
+            "subtask": "take bread",
+            "action": "take bread 1 from countertop 1",
+            "observation": "You pick up the bread 1 from the countertop 1."
+          },
+          {
+            "subtask": "go to microwave",
+            "action": "go to microwave 1",
+            "observation": "You arrive at microwave 1. The microwave 1 is closed."
+          },
+          {
+            "subtask": "heat bread with microwave",
+            "action": "open microwave 1",
+            "observation": "You open the microwave 1. The microwave 1 is open. In it, you see nothing."
+          },
+          {
+            "subtask": "heat bread with microwave",
+            "action": "move bread 1 to microwave 1",
+            "observation": "You move the bread 1 to the microwave 1."
+          }
+        ],
+        "success": 1,
+        "steps": 5,
+        "quality": 0.9896,
+        "source": "agent",
+        "source_split": "train",
+        "task_name": "pick_and_place_simple-Bread-None-Microwave-15/trial_T20190907_041007_141387"
+      },
+      {
+        "goal": "put some creditcard on desk.",
+        "kind": "pick_and_place",
+        "object": "creditcard",
+        "receptacle": "desk",
+        "subtasks": [
+          "take creditcard",
+          "go to desk",
+          "put creditcard on desk"
+        ],
+        "insight": "I MUST follow the order: go to sidetable -> take creditcard from sidetable -> go to desk -> move creditcard to desk",
+        "rule": {
+          "tool": "",
+          "precondition": "",
+          "forbidden": [],
+          "sequence": [
+            "go to sidetable",
+            "take creditcard from sidetable",
+            "go to desk",
+            "move creditcard to desk"
+          ]
+        },
+        "trajectory": [
+          {
+            "subtask": "take creditcard",
+            "action": "go to desk 1",
+            "observation": "You arrive at desk 1. On the desk 1, you see a alarmclock 2, a alarmclock 1, a book 2, a box 1, a cellphone 3, a cellphone 2, and a pencil 1."
+          },
+          {
+            "subtask": "take creditcard",
+            "action": "go to sidetable 1",
+            "observation": "You arrive at sidetable 1. On the sidetable 1, you see a cellphone 1, a creditcard 1, a keychain 1, a pen 2, and a pen 1."
+          },
+          {
+            "subtask": "take creditcard",
+            "action": "take creditcard 1 from sidetable 1",
+            "observation": "You pick up the creditcard 1 from the sidetable 1."
+          },
+          {
+            "subtask": "go to desk",
+            "action": "go to desk 1",
+            "observation": "You arrive at desk 1. On the desk 1, you see a alarmclock 2, a alarmclock 1, a book 2, a box 1, a cellphone 3, a cellphone 2, and a pencil 1."
+          },
+          {
+            "subtask": "put creditcard on desk",
+            "action": "move creditcard 1 to desk 1",
+            "observation": "You move the creditcard 1 to the desk 1."
+          }
+        ],
+        "success": 1,
+        "steps": 5,
+        "quality": 0.9896,
+        "source": "agent",
+        "source_split": "train",
+        "task_name": "pick_and_place_simple-CreditCard-None-Desk-310/trial_T20190908_033219_058539"
+      }
+    ],
+    "pick_clean_then_place": [
+      {
+        "goal": "clean some dishsponge and put it in countertop.",
+        "kind": "pick_clean_then_place",
+        "object": "dishsponge",
+        "receptacle": "countertop",
+        "subtasks": [
+          "go to countertop",
+          "take dishsponge",
+          "go to sinkbasin",
+          "clean dishsponge",
+          "go to countertop",
+          "put dishsponge in countertop"
+        ],
+        "insight": "I MUST follow the order: take dishsponge -> clean dishsponge with sinkbasin -> move dishsponge to countertop; use the sinkbasin for the state change; dishsponge cleaned",
+        "rule": {
+          "tool": "sinkbasin",
+          "precondition": "dishsponge cleaned",
+          "forbidden": [],
+          "sequence": [
+            "take dishsponge",
+            "clean dishsponge with sinkbasin",
+            "move dishsponge to countertop"
+          ]
+        },
+        "trajectory": [
+          {
+            "subtask": "go to countertop",
+            "action": "go to countertop 1",
+            "observation": "You arrive at countertop 1. On the countertop 1, you see a dishsponge 2, a soapbottle 2, a soapbottle 1, and a tissuebox 1."
+          },
+          {
+            "subtask": "take dishsponge",
+            "action": "take dishsponge 2 from countertop 1",
+            "observation": "You pick up the dishsponge 2 from the countertop 1."
+          },
+          {
+            "subtask": "go to sinkbasin",
+            "action": "go to sinkbasin 1",
+            "observation": "You arrive at sinkbasin 1. On the sinkbasin 1, you see a soapbar 2."
+          },
+          {
+            "subtask": "clean dishsponge",
+            "action": "clean dishsponge 2 with sinkbasin 1",
+            "observation": "You clean the dishsponge 2 using the sinkbasin 1."
+          },
+          {
+            "subtask": "go to countertop",
+            "action": "go to countertop 1",
+            "observation": "You arrive at countertop 1. On the countertop 1, you see a soapbottle 2, a soapbottle 1, and a tissuebox 1."
+          },
+          {
+            "subtask": "put dishsponge in countertop",
+            "action": "move dishsponge 2 to countertop 1",
+            "observation": "You move the dishsponge 2 to the countertop 1."
+          }
+        ],
+        "success": 1,
+        "steps": 6,
+        "quality": 0.9875,
+        "source": "agent",
+        "source_split": "train",
+        "task_name": "pick_clean_then_place_in_recep-DishSponge-None-CounterTop-427/trial_T20190909_010859_090150"
+      },
+      {
+        "goal": "put a clean soapbar in garbagecan.",
+        "kind": "pick_clean_then_place",
+        "object": "soapbar",
+        "receptacle": "garbagecan",
+        "subtasks": [
+          "go to countertop",
+          "take soapbar",
+          "go to sinkbasin",
+          "clean soapbar",
+          "go to garbagecan",
+          "open garbagecan",
+          "put soapbar in garbagecan"
+        ],
+        "insight": "I MUST follow the order: take object -> clean object with sinkbasin -> move object to target container; use the sinkbasin for the state change; clean the object using the sinkbasin before placing it into the target container; never do: place an unclean object into the target container, skip cleaning step",
+        "rule": {
+          "tool": "sinkbasin",
+          "precondition": "clean the object using the sinkbasin before placing it into the target container",
+          "forbidden": [
+            "place an unclean object into the target container",
+            "skip cleaning step"
+          ],
+          "sequence": [
+            "take object",
+            "clean object with sinkbasin",
+            "move object to target container"
+          ]
+        },
+        "trajectory": [
+          {
+            "subtask": "go to countertop",
+            "action": "go to countertop 1",
+            "observation": "You arrive at countertop 1. On the countertop 1, you see a sink 1, a soapbar 3, a soapbar 2, a soapbar 1, a spraybottle 2, a toiletpaper 2, and a toiletpaper 1."
+          },
+          {
+            "subtask": "take soapbar",
+            "action": "take soapbar 1 from countertop 1",
+            "observation": "You pick up the soapbar 1 from the countertop 1."
+          },
+          {
+            "subtask": "go to sinkbasin",
+            "action": "go to sinkbasin 1",
+            "observation": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing."
+          },
+          {
+            "subtask": "clean soapbar",
+            "action": "clean soapbar 1 with sinkbasin 1",
+            "observation": "You clean the soapbar 1 using the sinkbasin 1."
+          },
+          {
+            "subtask": "go to garbagecan",
+            "action": "go to garbagecan 1",
+            "observation": "You arrive at garbagecan 1. On the garbagecan 1, you see nothing."
+          },
+          {
+            "subtask": "open garbagecan",
+            "action": "move soapbar 1 to garbagecan 1",
+            "observation": "You move the soapbar 1 to the garbagecan 1."
+          }
+        ],
+        "success": 1,
+        "steps": 6,
+        "quality": 0.9875,
+        "source": "agent",
+        "source_split": "train",
+        "task_name": "pick_clean_then_place_in_recep-SoapBar-None-GarbageCan-406/trial_T20190907_015846_164761"
+      },
+      {
+        "goal": "put a clean dishsponge in countertop.",
+        "kind": "pick_clean_then_place",
+        "object": "dishsponge",
+        "receptacle": "countertop",
+        "subtasks": [
+          "take dishsponge",
+          "go to sinkbasin",
+          "clean dishsponge with sinkbasin",
+          "go to countertop",
+          "put dishsponge in countertop"
+        ],
+        "insight": "I MUST follow the order: pick up object -> clean object with sinkbasin -> move object to target; use the sinkbasin for the state change; clean the object; never do: place object without cleaning",
+        "rule": {
+          "tool": "sinkbasin",
+          "precondition": "clean the object",
+          "forbidden": [
+            "place object without cleaning"
+          ],
+          "sequence": [
+            "pick up object",
+            "clean object with sinkbasin",
+            "move object to target"
+          ]
+        },
+        "trajectory": [
+          {
+            "subtask": "take dishsponge",
+            "action": "look",
+            "observation": "You are in the middle of a room. Looking quickly around you, you see nothing."
+          },
+          {
+            "subtask": "take dishsponge",
+            "action": "go to countertop 1",
+            "observation": "You arrive at countertop 1. On the countertop 1, you see a dishsponge 3, a mirror 1, a papertowelroll 1, a showerglass 1, and a soapbottle 3."
+          },
+          {
+            "subtask": "take dishsponge",
+            "action": "take dishsponge 3 from countertop 1",
+            "observation": "You pick up the dishsponge 3 from the countertop 1."
+          },
+          {
+            "subtask": "go to sinkbasin",
+            "action": "go to sinkbasin 1",
+            "observation": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing."
+          },
+          {
+            "subtask": "clean dishsponge with sinkbasin",
+            "action": "clean dishsponge 3 with sinkbasin 1",
+            "observation": "You clean the dishsponge 3 using the sinkbasin 1."
+          },
+          {
+            "subtask": "go to countertop",
+            "action": "go to countertop 1",
+            "observation": "You arrive at countertop 1. On the countertop 1, you see a mirror 1, a papertowelroll 1, a showerglass 1, and a soapbottle 3."
+          },
+          {
+            "subtask": "put dishsponge in countertop",
+            "action": "move dishsponge 3 to countertop 1",
+            "observation": "You move the dishsponge 3 to the countertop 1."
+          }
+        ],
+        "success": 1,
+        "steps": 7,
+        "quality": 0.9854,
+        "source": "agent",
+        "source_split": "train",
+        "task_name": "pick_clean_then_place_in_recep-DishSponge-None-CounterTop-403/trial_T20190908_144337_493760"
+      }
+    ],
+    "pick_heat_then_place": [
+      {
+        "goal": "put a hot mug in coffeemachine.",
+        "kind": "pick_heat_then_place",
+        "object": "mug",
+        "receptacle": "coffeemachine",
+        "subtasks": [
+          "go to countertop",
+          "take mug",
+          "go to microwave",
+          "heat mug with microwave",
+          "go to coffeemachine",
+          "open coffeemachine",
+          "put mug in coffeemachine"
+        ],
+        "insight": "I MUST follow the order: pick up object -> heat object with microwave -> place object into target container; use the microwave for the state change; target container must be open; never do: place object into target before heating, heat object with target appliance",
+        "rule": {
+          "tool": "microwave",
+          "precondition": "target container must be open",
+          "forbidden": [
+            "place object into target before heating",
+            "heat object with target appliance"
+          ],
+          "sequence": [
+            "pick up object",
+            "heat object with microwave",
+            "place object into target container"
+          ]
+        },
+        "trajectory": [
+          {
+            "subtask": "go to countertop",
+            "action": "go to countertop 1",
+            "observation": "You arrive at countertop 1. On the countertop 1, you see a butterknife 1, a houseplant 1, a ladle 1, and a mug 1."
+          },
+          {
+            "subtask": "take mug",
+            "action": "take mug 1 from countertop 1",
+            "observation": "You pick up the mug 1 from the countertop 1."
+          },
+          {
+            "subtask": "go to microwave",
+            "action": "go to microwave 1",
+            "observation": "You arrive at microwave 1. The microwave 1 is closed."
+          },
+          {
+            "subtask": "heat mug with microwave",
+            "action": "heat mug 1 with microwave 1",
+            "observation": "You heat the mug 1 using the microwave 1."
+          }
+        ],
+        "success": 1,
+        "steps": 4,
+        "quality": 0.9917,
+        "source": "agent",
+        "source_split": "train",
+        "task_name": "pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-30/trial_T20190907_220045_510017"
+      },
+      {
+        "goal": "put a hot egg in diningtable.",
+        "kind": "pick_heat_then_place",
+        "object": "egg",
+        "receptacle": "diningtable",
+        "subtasks": [
+          "go to countertop",
+          "take egg",
+          "go to microwave",
+          "heat egg with microwave",
+          "go to diningtable",
+          "put egg in diningtable"
+        ],
+        "insight": "I MUST follow the order: go to source -> take object -> go to microwave -> heat object -> go to target -> move object to target; use the microwave for the state change; heat the object with the microwave before placing it in the target; never do: place object without heating",
+        "rule": {
+          "tool": "microwave",
+          "precondition": "heat the object with the microwave before placing it in the target",
+          "forbidden": [
+            "place object without heating"
+          ],
+          "sequence": [
+            "go to source",
+            "take object",
+            "go to microwave",
+            "heat object",
+            "go to target",
+            "move object to target"
+          ]
+        },
+        "trajectory": [
+          {
+            "subtask": "go to countertop",
+            "action": "go to countertop 1",
+            "observation": "You arrive at countertop 1. On the countertop 1, you see a egg 1."
+          },
+          {
+            "subtask": "take egg",
+            "action": "take egg 1 from countertop 1",
+            "observation": "You pick up the egg 1 from the countertop 1."
+          },
+          {
+            "subtask": "go to microwave",
+            "action": "go to microwave 1",
+            "observation": "You arrive at microwave 1. The microwave 1 is closed."
+          },
+          {
+            "subtask": "heat egg with microwave",
+            "action": "heat egg 1 with microwave 1",
+            "observation": "You heat the egg 1 using the microwave 1."
+          },
+          {
+            "subtask": "go to diningtable",
+            "action": "go to diningtable 1",
+            "observation": "You arrive at diningtable 1. On the diningtable 1, you see a butterknife 2, a dishsponge 2, a egg 2, a houseplant 1, a knife 2, a lettuce 3, a plate 3, a saltshaker 1, a soapbottle 1, and a spoon 1."
+          },
+          {
+            "subtask": "put egg in diningtable",
+            "action": "move egg 1 to diningtable 1",
+            "observation": "You move the egg 1 to the diningtable 1."
+          }
+        ],
+        "success": 1,
+        "steps": 6,
+        "quality": 0.9875,
+        "source": "agent",
+        "source_split": "train",
+        "task_name": "pick_heat_then_place_in_recep-Egg-None-DiningTable-18/trial_T20190908_051307_917970"
+      },
+      {
+        "goal": "heat some apple and put it in garbagecan.",
+        "kind": "pick_heat_then_place",
+        "object": "apple",
+        "receptacle": "garbagecan",
+        "subtasks": [
+          "take apple",
+          "go to microwave",
+          "heat apple with microwave",
+          "go to garbagecan",
+          "put apple in garbagecan"
+        ],
+        "insight": "I MUST follow the order: go to object's location -> take object -> go to microwave -> heat object with microwave -> go to target container -> move object to target container; use the microwave for the state change; object must be heated with the microwave before being placed into the target container; never do: placing the object into the target container before heating",
+        "rule": {
+          "tool": "microwave",
+          "precondition": "object must be heated with the microwave before being placed into the target container",
+          "forbidden": [
+            "placing the object into the target container before heating"
+          ],
+          "sequence": [
+            "go to object's location",
+            "take object",
+            "go to microwave",
+            "heat object with microwave",
+            "go to target container",
+            "move object to target container"
+          ]
+        },
+        "trajectory": [
+          {
+            "subtask": "take apple",
+            "action": "go to countertop 1",
+            "observation": "You arrive at countertop 1. On the countertop 1, you see a butterknife 1, a cellphone 1, a dishsponge 1, a knife 1, a mug 1, a pan 1, a peppershaker 2, a plate 2, a plate 1, a pot 1, a potato 2, a spatula 3, a spatula 1, a spoon 2, a tomato 1, a window 3, and a window 1."
+          },
+          {
+            "subtask": "take apple",
+            "action": "go to countertop 2",
+            "observation": "You arrive at countertop 2. On the countertop 2, you see a apple 1, a bowl 1, a bread 2, a bread 1, a butterknife 3, a butterknife 2, a egg 2, a fork 2, a knife 2, a lettuce 2, a lettuce 1, a peppershaker 3, a saltshaker 2, a soapbottle 3, a soapbottle 1, and a spoon 1."
+          },
+          {
+            "subtask": "take apple",
+            "action": "take apple 1 from countertop 2",
+            "observation": "You pick up the apple 1 from the countertop 2."
+          },
+          {
+            "subtask": "go to microwave",
+            "action": "go to microwave 1",
+            "observation": "You arrive at microwave 1. The microwave 1 is closed."
+          },
+          {
+            "subtask": "heat apple with microwave",
+            "action": "heat apple 1 with microwave 1",
+            "observation": "You heat the apple 1 using the microwave 1."
+          },
+          {
+            "subtask": "go to garbagecan",
+            "action": "go to garbagecan 1",
+            "observation": "You arrive at garbagecan 1. On the garbagecan 1, you see nothing."
+          },
+          {
+            "subtask": "put apple in garbagecan",
+            "action": "move apple 1 to garbagecan 1",
+            "observation": "You move the apple 1 to the garbagecan 1."
+          }
+        ],
+        "success": 1,
+        "steps": 7,
+        "quality": 0.9854,
+        "source": "agent",
+        "source_split": "train",
+        "task_name": "pick_heat_then_place_in_recep-Apple-None-GarbageCan-2/trial_T20190908_203856_118388"
+      }
+    ],
+    "pick_cool_then_place": [
+      {
+        "goal": "put a cool apple in garbagecan.",
+        "kind": "pick_cool_then_place",
+        "object": "apple",
+        "receptacle": "garbagecan",
+        "subtasks": [
+          "take apple",
+          "go to fridge",
+          "cool apple with fridge",
+          "go to garbagecan",
+          "open garbagecan",
+          "put apple in garbagecan"
+        ],
+        "insight": "I MUST follow the order: pick up object from source -> cool object with fridge -> move object to target container; use the fridge for the state change; object must be cooled with fridge before placement; never do: move/place object into target container before it is cooled",
+        "rule": {
+          "tool": "fridge",
+          "precondition": "object must be cooled with fridge before placement",
+          "forbidden": [
+            "move/place object into target container before it is cooled"
+          ],
+          "sequence": [
+            "pick up object from source",
+            "cool object with fridge",
+            "move object to target container"
+          ]
+        },
+        "trajectory": [
+          {
+            "subtask": "take apple",
+            "action": "go to fridge 1",
+            "observation": "You arrive at fridge 1. The fridge 1 is closed."
+          },
+          {
+            "subtask": "take apple",
+            "action": "go to countertop 1",
+            "observation": "You arrive at countertop 1. On the countertop 1, you see a apple 1, a bowl 2, a butterknife 2, a knife 1, a lettuce 1, a mug 1, a peppershaker 1, a plate 2, a saltshaker 1, and a winebottle 1."
+          },
+          {
+            "subtask": "take apple",
+            "action": "take apple 1 from countertop 1",
+            "observation": "You pick up the apple 1 from the countertop 1."
+          },
+          {
+            "subtask": "go to fridge",
+            "action": "go to fridge 1",
+            "observation": "You arrive at fridge 1. The fridge 1 is closed."
+          },
+          {
+            "subtask": "cool apple with fridge",
+            "action": "cool apple 1 with fridge 1",
+            "observation": "You cool the apple 1 using the fridge 1."
+          },
+          {
+            "subtask": "go to garbagecan",
+            "action": "go to garbagecan 1",
+            "observation": "You arrive at garbagecan 1. On the garbagecan 1, you see a potato 1."
+          },
+          {
+            "subtask": "open garbagecan",
+            "action": "move apple 1 to garbagecan 1",
+            "observation": "You move the apple 1 to the garbagecan 1."
+          }
+        ],
+        "success": 1,
+        "steps": 7,
+        "quality": 0.9854,
+        "source": "agent",
+        "source_split": "train",
+        "task_name": "pick_cool_then_place_in_recep-Apple-None-GarbageCan-17/trial_T20190908_234349_148006"
+      },
+      {
+        "goal": "put a cool plate in cabinet.",
+        "kind": "pick_cool_then_place",
+        "object": "plate",
+        "receptacle": "cabinet",
+        "subtasks": [
+          "take plate",
+          "go to fridge",
+          "cool plate with fridge",
+          "go to cabinet",
+          "open cabinet",
+          "put plate in cabinet"
+        ],
+        "insight": "I MUST follow the order: go to object -> take object -> go to fridge -> cool object with fridge -> go to cabinet -> open cabinet -> move object to cabinet; use the fridge for the state change; cool the object with the fridge, open the target cabinet; never do: place the object into the cabinet while it is closed",
+        "rule": {
+          "tool": "fridge",
+          "precondition": "cool the object with the fridge, open the target cabinet",
+          "forbidden": [
+            "place the object into the cabinet while it is closed"
+          ],
+          "sequence": [
+            "go to object",
+            "take object",
+            "go to fridge",
+            "cool object with fridge",
+            "go to cabinet",
+            "open cabinet",
+            "move object to cabinet"
+          ]
+        },
+        "trajectory": [
+          {
+            "subtask": "take plate",
+            "action": "go to diningtable 1",
+            "observation": "You arrive at diningtable 1. On the diningtable 1, you see a apple 2, a bowl 3, a bread 1, a butterknife 2, a egg 2, a fork 1, a knife 3, a ladle 2, a lettuce 3, a mug 2, a pan 1, a plate 1, a soapbottle 3, a soapbottle 2, a spatula 1, and a tomato 1."
+          },
+          {
+            "subtask": "take plate",
+            "action": "take plate 1 from diningtable 1",
+            "observation": "You pick up the plate 1 from the diningtable 1."
+          },
+          {
+            "subtask": "go to fridge",
+            "action": "go to fridge 1",
+            "observation": "You arrive at fridge 1. The fridge 1 is closed."
+          },
+          {
+            "subtask": "cool plate with fridge",
+            "action": "cool plate 1 with fridge 1",
+            "observation": "You cool the plate 1 using the fridge 1."
+          },
+          {
+            "subtask": "go to cabinet",
+            "action": "go to cabinet 1",
+            "observation": "You arrive at cabinet 1. The cabinet 1 is closed."
+          },
+          {
+            "subtask": "open cabinet",
+            "action": "open cabinet 1",
+            "observation": "You open the cabinet 1. The cabinet 1 is open. In it, you see nothing."
+          },
+          {
+            "subtask": "put plate in cabinet",
+            "action": "move plate 1 to cabinet 1",
+            "observation": "You move the plate 1 to the cabinet 1."
+          }
+        ],
+        "success": 1,
+        "steps": 7,
+        "quality": 0.9854,
+        "source": "agent",
+        "source_split": "train",
+        "task_name": "pick_cool_then_place_in_recep-Plate-None-Cabinet-4/trial_T20190908_082525_878826"
+      },
+      {
+        "goal": "put a cool mug in microwave.",
+        "kind": "pick_cool_then_place",
+        "object": "mug",
+        "receptacle": "microwave",
+        "subtasks": [
+          "take mug",
+          "go to fridge",
+          "cool mug with fridge",
+          "go to microwave",
+          "open microwave",
+          "put mug in microwave"
+        ],
+        "insight": "I MUST follow the order: take mug -> cool mug with fridge -> open microwave -> move mug to microwave; use the fridge for the state change; open microwave; never do: heat mug with microwave, move mug to microwave before cooling",
+        "rule": {
+          "tool": "fridge",
+          "precondition": "open microwave",
+          "forbidden": [
+            "heat mug with microwave",
+            "move mug to microwave before cooling"
+          ],
+          "sequence": [
+            "take mug",
+            "cool mug with fridge",
+            "open microwave",
+            "move mug to microwave"
+          ]
+        },
+        "trajectory": [
+          {
+            "subtask": "take mug",
+            "action": "go to coffeemachine 1",
+            "observation": "You arrive at coffeemachine 1. On the coffeemachine 1, you see nothing."
+          },
+          {
+            "subtask": "take mug",
+            "action": "go to countertop 1",
+            "observation": "You arrive at countertop 1. On the countertop 1, you see a butterknife 2, a egg 1, a knife 1, a ladle 1, a mug 2, a soapbottle 1, and a spoon 1."
+          },
+          {
+            "subtask": "take mug",
+            "action": "take mug 2 from countertop 1",
+            "observation": "You pick up the mug 2 from the countertop 1."
+          },
+          {
+            "subtask": "go to fridge",
+            "action": "go to fridge 1",
+            "observation": "You arrive at fridge 1. The fridge 1 is closed."
+          },
+          {
+            "subtask": "cool mug with fridge",
+            "action": "cool mug 2 with fridge 1",
+            "observation": "You cool the mug 2 using the fridge 1."
+          },
+          {
+            "subtask": "go to microwave",
+            "action": "go to microwave 1",
+            "observation": "You arrive at microwave 1. The microwave 1 is closed."
+          },
+          {
+            "subtask": "open microwave",
+            "action": "open microwave 1",
+            "observation": "You open the microwave 1. The microwave 1 is open. In it, you see nothing."
+          },
+          {
+            "subtask": "put mug in microwave",
+            "action": "move mug 2 to microwave 1",
+            "observation": "You move the mug 2 to the microwave 1."
+          }
+        ],
+        "success": 1,
+        "steps": 8,
+        "quality": 0.9833,
+        "source": "agent",
+        "source_split": "train",
+        "task_name": "pick_cool_then_place_in_recep-Mug-None-Microwave-20/trial_T20190908_125321_767640"
+      }
+    ],
+    "look_at_obj": [
+      {
+        "goal": "look at alarmclock under the desklamp.",
+        "kind": "look_at_obj",
+        "object": "alarmclock",
+        "receptacle": "desklamp",
+        "subtasks": [
+          "take alarmclock",
+          "go to desk",
+          "use desklamp"
+        ],
+        "insight": "I MUST follow the order: go to desk -> take alarmclock -> use desklamp; use the desklamp for the state change",
+        "rule": {
+          "tool": "desklamp",
+          "precondition": "",
+          "forbidden": [],
+          "sequence": [
+            "go to desk",
+            "take alarmclock",
+            "use desklamp"
+          ]
+        },
+        "trajectory": [
+          {
+            "subtask": "take alarmclock",
+            "action": "go to desk 1",
+            "observation": "You arrive at desk 1. On the desk 1, you see a alarmclock 1, a book 1, a cellphone 2, a cellphone 1, a creditcard 1, a desklamp 1, a keychain 2, a mug 1, a pen 2, a pen 1, and a pencil 1."
+          },
+          {
+            "subtask": "take alarmclock",
+            "action": "take alarmclock 1 from desk 1",
+            "observation": "You pick up the alarmclock 1 from the desk 1."
+          },
+          {
+            "subtask": "go to desk",
+            "action": "use desklamp 1",
+            "observation": "You turn on the desklamp 1."
+          }
+        ],
+        "success": 1,
+        "steps": 3,
+        "quality": 0.9938,
+        "source": "agent",
+        "source_split": "train",
+        "task_name": "look_at_obj_in_light-AlarmClock-None-DeskLamp-328/trial_T20190908_175801_507648"
+      },
+      {
+        "goal": "look at statue under the desklamp.",
+        "kind": "look_at_obj",
+        "object": "statue",
+        "receptacle": "desklamp",
+        "subtasks": [
+          "take statue",
+          "go to desk",
+          "use desklamp"
+        ],
+        "insight": "I MUST follow the order: go to sidetable -> take statue -> use desklamp -> look at statue; use the desklamp for the state change",
+        "rule": {
+          "tool": "desklamp",
+          "precondition": "",
+          "forbidden": [],
+          "sequence": [
+            "go to sidetable",
+            "take statue",
+            "use desklamp",
+            "look at statue"
+          ]
+        },
+        "trajectory": [
+          {
+            "subtask": "take statue",
+            "action": "go to sidetable 1",
+            "observation": "You arrive at sidetable 1. On the sidetable 1, you see a creditcard 1, a desklamp 1, and a statue 1."
+          },
+          {
+            "subtask": "take statue",
+            "action": "take statue 1 from sidetable 1",
+            "observation": "You pick up the statue 1 from the sidetable 1."
+          },
+          {
+            "subtask": "go to desk",
+            "action": "use desklamp 1",
+            "observation": "You turn on the desklamp 1."
+          }
+        ],
+        "success": 1,
+        "steps": 3,
+        "quality": 0.9938,
+        "source": "agent",
+        "source_split": "train",
+        "task_name": "look_at_obj_in_light-Statue-None-DeskLamp-216/trial_T20190909_082906_860462"
+      },
+      {
+        "goal": "look at pencil under the desklamp.",
+        "kind": "look_at_obj",
+        "object": "pencil",
+        "receptacle": "desklamp",
+        "subtasks": [
+          "go to sidetable 1",
+          "take pencil 1 from sidetable 1",
+          "use desklamp 1"
+        ],
+        "insight": "I MUST follow the order: look -> go to sidetable -> take pencil -> use desklamp; use the desklamp for the state change",
+        "rule": {
+          "tool": "desklamp",
+          "precondition": "",
+          "forbidden": [],
+          "sequence": [
+            "look",
+            "go to sidetable",
+            "take pencil",
+            "use desklamp"
+          ]
+        },
+        "trajectory": [
+          {
+            "action": "look",
+            "observation": "You are in the middle of a room. Looking quickly around you, you see nothing."
+          },
+          {
+            "action": "go to sidetable 1",
+            "observation": "You arrive at sidetable 1. On the sidetable 1, you see a cd 2, a cd 1, a cellphone 1, a creditcard 1, a desklamp 1, and a pencil 1."
+          },
+          {
+            "action": "take pencil 1 from sidetable 1",
+            "observation": "You pick up the pencil 1 from the sidetable 1."
+          },
+          {
+            "action": "use desklamp 1",
+            "observation": "You turn on the desklamp 1."
+          }
+        ],
+        "success": 1,
+        "steps": 4,
+        "quality": 0.9917,
+        "source": "expert",
+        "source_split": "train",
+        "task_name": "look_at_obj_in_light-Pencil-None-DeskLamp-309/trial_T20190906_203043_983029"
+      }
+    ],
+    "pick_two_obj": [
+      {
+        "goal": "find two cellphone and put them in bed.",
+        "kind": "pick_two_obj",
+        "object": "cellphone",
+        "receptacle": "bed",
+        "subtasks": [
+          "take cellphone",
+          "go to bed",
+          "put cellphone in bed",
+          "take cellphone",
+          "go to bed",
+          "put cellphone in bed"
+        ],
+        "insight": "I MUST follow the order: go to object location -> take object -> go to bed -> move object to bed",
+        "rule": {
+          "tool": "",
+          "precondition": "",
+          "forbidden": [],
+          "sequence": [
+            "go to object location",
+            "take object",
+            "go to bed",
+            "move object to bed"
+          ]
+        },
+        "trajectory": [
+          {
+            "subtask": "take cellphone",
+            "action": "go to sidetable 1",
+            "observation": "You arrive at sidetable 1. On the sidetable 1, you see a alarmclock 1, a cd 1, a cellphone 1, and a keychain 1."
+          },
+          {
+            "subtask": "take cellphone",
+            "action": "take cellphone 1 from sidetable 1",
+            "observation": "You pick up the cellphone 1 from the sidetable 1."
+          },
+          {
+            "subtask": "go to bed",
+            "action": "go to bed 1",
+            "observation": "You arrive at bed 1. On the bed 1, you see a book 2, a book 1, a laptop 1, a pillow 1, and a teddybear 1."
+          },
+          {
+            "subtask": "put cellphone in bed",
+            "action": "move cellphone 1 to bed 1",
+            "observation": "You move the cellphone 1 to the bed 1."
+          },
+          {
+            "subtask": "take cellphone",
+            "action": "go to desk 1",
+            "observation": "You arrive at desk 1. On the desk 1, you see a alarmclock 2, a book 3, a cellphone 3, a cellphone 2, a desklamp 1, and a pencil 2."
+          },
+          {
+            "subtask": "take cellphone",
+            "action": "take cellphone 2 from desk 1",
+            "observation": "You pick up the cellphone 2 from the desk 1."
+          },
+          {
+            "subtask": "go to bed",
+            "action": "go to bed 1",
+            "observation": "You arrive at bed 1. On the bed 1, you see a book 2, a book 1, a cellphone 1, a laptop 1, a pillow 1, and a teddybear 1."
+          },
+          {
+            "subtask": "put cellphone in bed",
+            "action": "move cellphone 2 to bed 1",
+            "observation": "You move the cellphone 2 to the bed 1."
+          }
+        ],
+        "success": 1,
+        "steps": 8,
+        "quality": 0.9833,
+        "source": "agent",
+        "source_split": "train",
+        "task_name": "pick_two_obj_and_place-CellPhone-None-Bed-306/trial_T20190908_091940_573714"
+      },
+      {
+        "goal": "find two cellphone and put them in diningtable.",
+        "kind": "pick_two_obj",
+        "object": "cellphone",
+        "receptacle": "diningtable",
+        "subtasks": [
+          "take cellphone",
+          "go to diningtable",
+          "put cellphone in diningtable",
+          "take cellphone",
+          "go to diningtable",
+          "put cellphone in diningtable"
+        ],
+        "insight": "I MUST follow the order: go to object location -> take object -> go to target container -> move object",
+        "rule": {
+          "tool": "",
+          "precondition": "",
+          "forbidden": [],
+          "sequence": [
+            "go to object location",
+            "take object",
+            "go to target container",
+            "move object"
+          ]
+        },
+        "trajectory": [
+          {
+            "subtask": "take cellphone",
+            "action": "go to bed 1",
+            "observation": "You arrive at bed 1. On the bed 1, you see a cellphone 2, a laptop 1, and a teddybear 1."
+          },
+          {
+            "subtask": "take cellphone",
+            "action": "take cellphone 2 from bed 1",
+            "observation": "You pick up the cellphone 2 from the bed 1."
+          },
+          {
+            "subtask": "go to diningtable",
+            "action": "go to diningtable 1",
+            "observation": "You arrive at diningtable 1. On the diningtable 1, you see a alarmclock 1, a book 1, a cd 1, and a watch 1."
+          },
+          {
+            "subtask": "put cellphone in diningtable",
+            "action": "move cellphone 2 to diningtable 1",
+            "observation": "You move the cellphone 2 to the diningtable 1."
+          },
+          {
+            "subtask": "take cellphone",
+            "action": "go to bed 2",
+            "observation": "You arrive at bed 2. On the bed 2, you see a cellphone 4, a cellphone 3, a pillow 2, and a pillow 1."
+          },
+          {
+            "subtask": "take cellphone",
+            "action": "take cellphone 3 from bed 2",
+            "observation": "You pick up the cellphone 3 from the bed 2."
+          },
+          {
+            "subtask": "go to diningtable",
+            "action": "go to diningtable 1",
+            "observation": "You arrive at diningtable 1. On the diningtable 1, you see a alarmclock 1, a book 1, a cd 1, a cellphone 2, and a watch 1."
+          },
+          {
+            "subtask": "put cellphone in diningtable",
+            "action": "move cellphone 3 to diningtable 1",
+            "observation": "You move the cellphone 3 to the diningtable 1."
+          }
+        ],
+        "success": 1,
+        "steps": 8,
+        "quality": 0.9833,
+        "source": "agent",
+        "source_split": "train",
+        "task_name": "pick_two_obj_and_place-CellPhone-None-DiningTable-326/trial_T20190907_125954_586140"
+      },
+      {
+        "goal": "find two bowl and put them in desk.",
+        "kind": "pick_two_obj",
+        "object": "bowl",
+        "receptacle": "desk",
+        "subtasks": [
+          "take bowl",
+          "go to desk",
+          "put bowl in desk",
+          "take bowl",
+          "go to desk",
+          "put bowl in desk"
+        ],
+        "insight": "I MUST follow the order: locate bowl -> take bowl -> go to desk -> move bowl to desk",
+        "rule": {
+          "tool": "",
+          "precondition": "",
+          "forbidden": [],
+          "sequence": [
+            "locate bowl",
+            "take bowl",
+            "go to desk",
+            "move bowl to desk"
+          ]
+        },
+        "trajectory": [
+          {
+            "subtask": "take bowl",
+            "action": "inventory",
+            "observation": "You are not carrying anything."
+          },
+          {
+            "subtask": "take bowl",
+            "action": "go to shelf 1",
+            "observation": "You arrive at shelf 1. On the shelf 1, you see nothing."
+          },
+          {
+            "subtask": "take bowl",
+            "action": "go to shelf 2",
+            "observation": "You arrive at shelf 2. On the shelf 2, you see a pen 1."
+          },
+          {
+            "subtask": "take bowl",
+            "action": "go to shelf 3",
+            "observation": "You arrive at shelf 3. On the shelf 3, you see a bowl 1, and a creditcard 1."
+          },
+          {
+            "subtask": "take bowl",
+            "action": "take bowl 1 from shelf 3",
+            "observation": "You pick up the bowl 1 from the shelf 3."
+          },
+          {
+            "subtask": "go to desk",
+            "action": "go to desk 1",
+            "observation": "You arrive at desk 1. On the desk 1, you see a laptop 1, and a pen 2."
+          },
+          {
+            "subtask": "put bowl in desk",
+            "action": "move bowl 1 to desk 1",
+            "observation": "You move the bowl 1 to the desk 1."
+          },
+          {
+            "subtask": "take bowl",
+            "action": "go to shelf 4",
+            "observation": "You arrive at shelf 4. On the shelf 4, you see a alarmclock 1, and a bowl 2."
+          },
+          {
+            "subtask": "take bowl",
+            "action": "take bowl 2 from shelf 4",
+            "observation": "You pick up the bowl 2 from the shelf 4."
+          },
+          {
+            "subtask": "go to desk",
+            "action": "go to desk 1",
+            "observation": "You arrive at desk 1. On the desk 1, you see a bowl 1, a laptop 1, and a pen 2."
+          },
+          {
+            "subtask": "put bowl in desk",
+            "action": "move bowl 2 to desk 1",
+            "observation": "You move the bowl 2 to the desk 1."
+          }
+        ],
+        "success": 1,
+        "steps": 11,
+        "quality": 0.9771,
+        "source": "agent",
+        "source_split": "train",
+        "task_name": "pick_two_obj_and_place-Bowl-None-Desk-327/trial_T20190908_040620_961547"
+      }
+    ]
+  },
+  "selection": "three shortest distinct successful training trajectories per task kind"
+}

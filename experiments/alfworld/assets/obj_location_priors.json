@@ -1,0 +1,1982 @@
+{
+ "alarmclock": [
+  {
+   "receptacle": "desk",
+   "count": 462
+  },
+  {
+   "receptacle": "shelf",
+   "count": 281
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 246
+  },
+  {
+   "receptacle": "dresser",
+   "count": 231
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 92
+  },
+  {
+   "receptacle": "countertop",
+   "count": 15
+  }
+ ],
+ "apple": [
+  {
+   "receptacle": "fridge",
+   "count": 851
+  },
+  {
+   "receptacle": "countertop",
+   "count": 848
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 542
+  },
+  {
+   "receptacle": "microwave",
+   "count": 467
+  },
+  {
+   "receptacle": "garbagecan",
+   "count": 443
+  },
+  {
+   "receptacle": "sinkbasin",
+   "count": 309
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 75
+  }
+ ],
+ "bathtub": [
+  {
+   "receptacle": "bathtubbasin",
+   "count": 28
+  }
+ ],
+ "book": [
+  {
+   "receptacle": "bed",
+   "count": 724
+  },
+  {
+   "receptacle": "desk",
+   "count": 290
+  },
+  {
+   "receptacle": "countertop",
+   "count": 195
+  },
+  {
+   "receptacle": "drawer",
+   "count": 191
+  },
+  {
+   "receptacle": "dresser",
+   "count": 133
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 91
+  },
+  {
+   "receptacle": "cabinet",
+   "count": 81
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 78
+  },
+  {
+   "receptacle": "coffeetable",
+   "count": 68
+  },
+  {
+   "receptacle": "armchair",
+   "count": 61
+  },
+  {
+   "receptacle": "sofa",
+   "count": 53
+  },
+  {
+   "receptacle": "shelf",
+   "count": 35
+  },
+  {
+   "receptacle": "tvstand",
+   "count": 2
+  }
+ ],
+ "bowl": [
+  {
+   "receptacle": "cabinet",
+   "count": 1205
+  },
+  {
+   "receptacle": "countertop",
+   "count": 706
+  },
+  {
+   "receptacle": "fridge",
+   "count": 689
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 585
+  },
+  {
+   "receptacle": "shelf",
+   "count": 232
+  },
+  {
+   "receptacle": "desk",
+   "count": 231
+  },
+  {
+   "receptacle": "microwave",
+   "count": 105
+  },
+  {
+   "receptacle": "sinkbasin",
+   "count": 104
+  },
+  {
+   "receptacle": "dresser",
+   "count": 82
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 41
+  },
+  {
+   "receptacle": "coffeetable",
+   "count": 33
+  },
+  {
+   "receptacle": "tvstand",
+   "count": 18
+  }
+ ],
+ "box": [
+  {
+   "receptacle": "diningtable",
+   "count": 145
+  },
+  {
+   "receptacle": "sofa",
+   "count": 142
+  },
+  {
+   "receptacle": "coffeetable",
+   "count": 136
+  },
+  {
+   "receptacle": "shelf",
+   "count": 49
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 46
+  },
+  {
+   "receptacle": "desk",
+   "count": 40
+  },
+  {
+   "receptacle": "armchair",
+   "count": 26
+  },
+  {
+   "receptacle": "cabinet",
+   "count": 25
+  },
+  {
+   "receptacle": "dresser",
+   "count": 21
+  },
+  {
+   "receptacle": "tvstand",
+   "count": 16
+  },
+  {
+   "receptacle": "ottoman",
+   "count": 3
+  }
+ ],
+ "bread": [
+  {
+   "receptacle": "countertop",
+   "count": 1513
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 850
+  },
+  {
+   "receptacle": "fridge",
+   "count": 336
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 18
+  },
+  {
+   "receptacle": "garbagecan",
+   "count": 17
+  },
+  {
+   "receptacle": "microwave",
+   "count": 11
+  },
+  {
+   "receptacle": "coffeemachine",
+   "count": 1
+  }
+ ],
+ "butterknife": [
+  {
+   "receptacle": "countertop",
+   "count": 1780
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 811
+  },
+  {
+   "receptacle": "drawer",
+   "count": 260
+  },
+  {
+   "receptacle": "sinkbasin",
+   "count": 166
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 44
+  }
+ ],
+ "candle": [
+  {
+   "receptacle": "toilet",
+   "count": 392
+  },
+  {
+   "receptacle": "countertop",
+   "count": 378
+  },
+  {
+   "receptacle": "cabinet",
+   "count": 194
+  },
+  {
+   "receptacle": "drawer",
+   "count": 190
+  },
+  {
+   "receptacle": "shelf",
+   "count": 89
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 77
+  },
+  {
+   "receptacle": "coffeetable",
+   "count": 31
+  },
+  {
+   "receptacle": "cart",
+   "count": 25
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 22
+  },
+  {
+   "receptacle": "dresser",
+   "count": 18
+  },
+  {
+   "receptacle": "tvstand",
+   "count": 7
+  }
+ ],
+ "cd": [
+  {
+   "receptacle": "drawer",
+   "count": 389
+  },
+  {
+   "receptacle": "desk",
+   "count": 268
+  },
+  {
+   "receptacle": "dresser",
+   "count": 193
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 178
+  },
+  {
+   "receptacle": "shelf",
+   "count": 120
+  },
+  {
+   "receptacle": "garbagecan",
+   "count": 116
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 79
+  },
+  {
+   "receptacle": "cabinet",
+   "count": 24
+  },
+  {
+   "receptacle": "armchair",
+   "count": 21
+  },
+  {
+   "receptacle": "safe",
+   "count": 17
+  }
+ ],
+ "cellphone": [
+  {
+   "receptacle": "bed",
+   "count": 488
+  },
+  {
+   "receptacle": "drawer",
+   "count": 452
+  },
+  {
+   "receptacle": "desk",
+   "count": 284
+  },
+  {
+   "receptacle": "dresser",
+   "count": 210
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 193
+  },
+  {
+   "receptacle": "countertop",
+   "count": 153
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 135
+  },
+  {
+   "receptacle": "shelf",
+   "count": 130
+  },
+  {
+   "receptacle": "armchair",
+   "count": 65
+  },
+  {
+   "receptacle": "safe",
+   "count": 44
+  },
+  {
+   "receptacle": "sofa",
+   "count": 38
+  },
+  {
+   "receptacle": "coffeetable",
+   "count": 33
+  },
+  {
+   "receptacle": "cabinet",
+   "count": 11
+  },
+  {
+   "receptacle": "ottoman",
+   "count": 7
+  },
+  {
+   "receptacle": "tvstand",
+   "count": 3
+  }
+ ],
+ "cloth": [
+  {
+   "receptacle": "bathtubbasin",
+   "count": 374
+  },
+  {
+   "receptacle": "cabinet",
+   "count": 249
+  },
+  {
+   "receptacle": "countertop",
+   "count": 219
+  },
+  {
+   "receptacle": "drawer",
+   "count": 212
+  },
+  {
+   "receptacle": "sinkbasin",
+   "count": 102
+  },
+  {
+   "receptacle": "toilet",
+   "count": 63
+  },
+  {
+   "receptacle": "shelf",
+   "count": 62
+  },
+  {
+   "receptacle": "cart",
+   "count": 25
+  },
+  {
+   "receptacle": "dresser",
+   "count": 20
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 2
+  }
+ ],
+ "creditcard": [
+  {
+   "receptacle": "drawer",
+   "count": 686
+  },
+  {
+   "receptacle": "shelf",
+   "count": 384
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 351
+  },
+  {
+   "receptacle": "desk",
+   "count": 273
+  },
+  {
+   "receptacle": "dresser",
+   "count": 251
+  },
+  {
+   "receptacle": "armchair",
+   "count": 241
+  },
+  {
+   "receptacle": "sofa",
+   "count": 217
+  },
+  {
+   "receptacle": "coffeetable",
+   "count": 161
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 159
+  },
+  {
+   "receptacle": "countertop",
+   "count": 155
+  },
+  {
+   "receptacle": "tvstand",
+   "count": 73
+  },
+  {
+   "receptacle": "ottoman",
+   "count": 11
+  },
+  {
+   "receptacle": "safe",
+   "count": 2
+  }
+ ],
+ "cup": [
+  {
+   "receptacle": "cabinet",
+   "count": 820
+  },
+  {
+   "receptacle": "countertop",
+   "count": 715
+  },
+  {
+   "receptacle": "fridge",
+   "count": 711
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 498
+  },
+  {
+   "receptacle": "sinkbasin",
+   "count": 309
+  },
+  {
+   "receptacle": "microwave",
+   "count": 270
+  },
+  {
+   "receptacle": "shelf",
+   "count": 84
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 70
+  }
+ ],
+ "curtains": [
+  {
+   "receptacle": "sidetable",
+   "count": 19
+  }
+ ],
+ "desklamp": [
+  {
+   "receptacle": "sidetable",
+   "count": 266
+  },
+  {
+   "receptacle": "desk",
+   "count": 195
+  },
+  {
+   "receptacle": "dresser",
+   "count": 139
+  },
+  {
+   "receptacle": "shelf",
+   "count": 60
+  },
+  {
+   "receptacle": "coffeetable",
+   "count": 11
+  }
+ ],
+ "dishsponge": [
+  {
+   "receptacle": "countertop",
+   "count": 931
+  },
+  {
+   "receptacle": "cabinet",
+   "count": 823
+  },
+  {
+   "receptacle": "drawer",
+   "count": 779
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 427
+  },
+  {
+   "receptacle": "sinkbasin",
+   "count": 283
+  },
+  {
+   "receptacle": "garbagecan",
+   "count": 200
+  },
+  {
+   "receptacle": "shelf",
+   "count": 127
+  },
+  {
+   "receptacle": "bathtubbasin",
+   "count": 59
+  },
+  {
+   "receptacle": "toilet",
+   "count": 36
+  },
+  {
+   "receptacle": "cart",
+   "count": 29
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 25
+  }
+ ],
+ "egg": [
+  {
+   "receptacle": "fridge",
+   "count": 867
+  },
+  {
+   "receptacle": "countertop",
+   "count": 814
+  },
+  {
+   "receptacle": "garbagecan",
+   "count": 443
+  },
+  {
+   "receptacle": "sinkbasin",
+   "count": 430
+  },
+  {
+   "receptacle": "microwave",
+   "count": 429
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 412
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 66
+  }
+ ],
+ "floorlamp": [
+  {
+   "receptacle": "sinkbasin",
+   "count": 44
+  }
+ ],
+ "fork": [
+  {
+   "receptacle": "countertop",
+   "count": 1433
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 771
+  },
+  {
+   "receptacle": "drawer",
+   "count": 729
+  },
+  {
+   "receptacle": "sinkbasin",
+   "count": 281
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 54
+  }
+ ],
+ "glassbottle": [
+  {
+   "receptacle": "cabinet",
+   "count": 243
+  },
+  {
+   "receptacle": "countertop",
+   "count": 213
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 111
+  },
+  {
+   "receptacle": "fridge",
+   "count": 76
+  },
+  {
+   "receptacle": "sinkbasin",
+   "count": 74
+  },
+  {
+   "receptacle": "garbagecan",
+   "count": 57
+  },
+  {
+   "receptacle": "shelf",
+   "count": 30
+  }
+ ],
+ "handtowel": [
+  {
+   "receptacle": "handtowelholder",
+   "count": 768
+  },
+  {
+   "receptacle": "countertop",
+   "count": 48
+  },
+  {
+   "receptacle": "toilet",
+   "count": 29
+  },
+  {
+   "receptacle": "garbagecan",
+   "count": 9
+  },
+  {
+   "receptacle": "cabinet",
+   "count": 5
+  }
+ ],
+ "houseplant": [
+  {
+   "receptacle": "countertop",
+   "count": 523
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 194
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 172
+  },
+  {
+   "receptacle": "shelf",
+   "count": 87
+  },
+  {
+   "receptacle": "coffeetable",
+   "count": 81
+  },
+  {
+   "receptacle": "desk",
+   "count": 66
+  },
+  {
+   "receptacle": "dresser",
+   "count": 54
+  },
+  {
+   "receptacle": "cabinet",
+   "count": 33
+  },
+  {
+   "receptacle": "tvstand",
+   "count": 15
+  }
+ ],
+ "kettle": [
+  {
+   "receptacle": "stoveburner",
+   "count": 655
+  },
+  {
+   "receptacle": "countertop",
+   "count": 396
+  },
+  {
+   "receptacle": "cabinet",
+   "count": 395
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 119
+  },
+  {
+   "receptacle": "sinkbasin",
+   "count": 25
+  },
+  {
+   "receptacle": "shelf",
+   "count": 14
+  }
+ ],
+ "keychain": [
+  {
+   "receptacle": "drawer",
+   "count": 518
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 373
+  },
+  {
+   "receptacle": "shelf",
+   "count": 268
+  },
+  {
+   "receptacle": "desk",
+   "count": 265
+  },
+  {
+   "receptacle": "dresser",
+   "count": 249
+  },
+  {
+   "receptacle": "coffeetable",
+   "count": 157
+  },
+  {
+   "receptacle": "armchair",
+   "count": 125
+  },
+  {
+   "receptacle": "sofa",
+   "count": 116
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 113
+  },
+  {
+   "receptacle": "safe",
+   "count": 61
+  },
+  {
+   "receptacle": "tvstand",
+   "count": 57
+  },
+  {
+   "receptacle": "ottoman",
+   "count": 16
+  },
+  {
+   "receptacle": "cabinet",
+   "count": 11
+  },
+  {
+   "receptacle": "countertop",
+   "count": 1
+  }
+ ],
+ "knife": [
+  {
+   "receptacle": "countertop",
+   "count": 1525
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 805
+  },
+  {
+   "receptacle": "drawer",
+   "count": 663
+  },
+  {
+   "receptacle": "sinkbasin",
+   "count": 149
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 32
+  },
+  {
+   "receptacle": "coffeemachine",
+   "count": 4
+  },
+  {
+   "receptacle": "garbagecan",
+   "count": 3
+  }
+ ],
+ "ladle": [
+  {
+   "receptacle": "countertop",
+   "count": 484
+  },
+  {
+   "receptacle": "cabinet",
+   "count": 303
+  },
+  {
+   "receptacle": "drawer",
+   "count": 220
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 169
+  },
+  {
+   "receptacle": "sinkbasin",
+   "count": 26
+  }
+ ],
+ "laptop": [
+  {
+   "receptacle": "bed",
+   "count": 881
+  },
+  {
+   "receptacle": "desk",
+   "count": 237
+  },
+  {
+   "receptacle": "sofa",
+   "count": 188
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 166
+  },
+  {
+   "receptacle": "coffeetable",
+   "count": 165
+  },
+  {
+   "receptacle": "dresser",
+   "count": 99
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 53
+  },
+  {
+   "receptacle": "armchair",
+   "count": 48
+  },
+  {
+   "receptacle": "tvstand",
+   "count": 34
+  },
+  {
+   "receptacle": "ottoman",
+   "count": 23
+  },
+  {
+   "receptacle": "countertop",
+   "count": 11
+  }
+ ],
+ "lettuce": [
+  {
+   "receptacle": "countertop",
+   "count": 1256
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 874
+  },
+  {
+   "receptacle": "fridge",
+   "count": 716
+  },
+  {
+   "receptacle": "sinkbasin",
+   "count": 150
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 48
+  },
+  {
+   "receptacle": "garbagecan",
+   "count": 46
+  }
+ ],
+ "mirror": [
+  {
+   "receptacle": "countertop",
+   "count": 85
+  },
+  {
+   "receptacle": "dresser",
+   "count": 18
+  }
+ ],
+ "mug": [
+  {
+   "receptacle": "countertop",
+   "count": 1055
+  },
+  {
+   "receptacle": "coffeemachine",
+   "count": 783
+  },
+  {
+   "receptacle": "cabinet",
+   "count": 653
+  },
+  {
+   "receptacle": "fridge",
+   "count": 513
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 453
+  },
+  {
+   "receptacle": "microwave",
+   "count": 276
+  },
+  {
+   "receptacle": "desk",
+   "count": 248
+  },
+  {
+   "receptacle": "sinkbasin",
+   "count": 221
+  },
+  {
+   "receptacle": "shelf",
+   "count": 195
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 151
+  },
+  {
+   "receptacle": "dresser",
+   "count": 109
+  }
+ ],
+ "newspaper": [
+  {
+   "receptacle": "sofa",
+   "count": 147
+  },
+  {
+   "receptacle": "coffeetable",
+   "count": 116
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 97
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 80
+  },
+  {
+   "receptacle": "armchair",
+   "count": 63
+  },
+  {
+   "receptacle": "shelf",
+   "count": 62
+  },
+  {
+   "receptacle": "dresser",
+   "count": 44
+  },
+  {
+   "receptacle": "tvstand",
+   "count": 17
+  },
+  {
+   "receptacle": "drawer",
+   "count": 13
+  },
+  {
+   "receptacle": "ottoman",
+   "count": 13
+  },
+  {
+   "receptacle": "garbagecan",
+   "count": 10
+  }
+ ],
+ "pan": [
+  {
+   "receptacle": "stoveburner",
+   "count": 1599
+  },
+  {
+   "receptacle": "countertop",
+   "count": 1038
+  },
+  {
+   "receptacle": "cabinet",
+   "count": 214
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 147
+  },
+  {
+   "receptacle": "fridge",
+   "count": 122
+  },
+  {
+   "receptacle": "toaster",
+   "count": 3
+  },
+  {
+   "receptacle": "sinkbasin",
+   "count": 1
+  }
+ ],
+ "papertowelroll": [
+  {
+   "receptacle": "countertop",
+   "count": 368
+  },
+  {
+   "receptacle": "garbagecan",
+   "count": 100
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 97
+  },
+  {
+   "receptacle": "shelf",
+   "count": 68
+  },
+  {
+   "receptacle": "toilet",
+   "count": 26
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 13
+  },
+  {
+   "receptacle": "cart",
+   "count": 5
+  }
+ ],
+ "pen": [
+  {
+   "receptacle": "desk",
+   "count": 438
+  },
+  {
+   "receptacle": "drawer",
+   "count": 351
+  },
+  {
+   "receptacle": "dresser",
+   "count": 293
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 280
+  },
+  {
+   "receptacle": "shelf",
+   "count": 260
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 180
+  },
+  {
+   "receptacle": "countertop",
+   "count": 99
+  },
+  {
+   "receptacle": "coffeetable",
+   "count": 66
+  },
+  {
+   "receptacle": "garbagecan",
+   "count": 51
+  },
+  {
+   "receptacle": "tvstand",
+   "count": 12
+  }
+ ],
+ "pencil": [
+  {
+   "receptacle": "drawer",
+   "count": 385
+  },
+  {
+   "receptacle": "desk",
+   "count": 380
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 322
+  },
+  {
+   "receptacle": "shelf",
+   "count": 273
+  },
+  {
+   "receptacle": "dresser",
+   "count": 182
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 139
+  },
+  {
+   "receptacle": "garbagecan",
+   "count": 106
+  },
+  {
+   "receptacle": "countertop",
+   "count": 75
+  },
+  {
+   "receptacle": "coffeetable",
+   "count": 49
+  },
+  {
+   "receptacle": "tvstand",
+   "count": 10
+  }
+ ],
+ "peppershaker": [
+  {
+   "receptacle": "cabinet",
+   "count": 1178
+  },
+  {
+   "receptacle": "countertop",
+   "count": 1078
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 598
+  },
+  {
+   "receptacle": "drawer",
+   "count": 528
+  },
+  {
+   "receptacle": "shelf",
+   "count": 116
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 88
+  }
+ ],
+ "pillow": [
+  {
+   "receptacle": "bed",
+   "count": 1234
+  },
+  {
+   "receptacle": "sofa",
+   "count": 437
+  },
+  {
+   "receptacle": "armchair",
+   "count": 135
+  },
+  {
+   "receptacle": "ottoman",
+   "count": 8
+  }
+ ],
+ "plate": [
+  {
+   "receptacle": "cabinet",
+   "count": 1188
+  },
+  {
+   "receptacle": "countertop",
+   "count": 905
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 615
+  },
+  {
+   "receptacle": "fridge",
+   "count": 276
+  },
+  {
+   "receptacle": "shelf",
+   "count": 107
+  },
+  {
+   "receptacle": "coffeetable",
+   "count": 78
+  },
+  {
+   "receptacle": "sinkbasin",
+   "count": 69
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 36
+  },
+  {
+   "receptacle": "microwave",
+   "count": 21
+  },
+  {
+   "receptacle": "dresser",
+   "count": 6
+  },
+  {
+   "receptacle": "tvstand",
+   "count": 6
+  }
+ ],
+ "pot": [
+  {
+   "receptacle": "stoveburner",
+   "count": 2335
+  },
+  {
+   "receptacle": "countertop",
+   "count": 453
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 142
+  },
+  {
+   "receptacle": "fridge",
+   "count": 134
+  },
+  {
+   "receptacle": "cabinet",
+   "count": 113
+  },
+  {
+   "receptacle": "shelf",
+   "count": 26
+  },
+  {
+   "receptacle": "sinkbasin",
+   "count": 14
+  },
+  {
+   "receptacle": "toaster",
+   "count": 2
+  }
+ ],
+ "potato": [
+  {
+   "receptacle": "countertop",
+   "count": 948
+  },
+  {
+   "receptacle": "fridge",
+   "count": 886
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 556
+  },
+  {
+   "receptacle": "microwave",
+   "count": 367
+  },
+  {
+   "receptacle": "sinkbasin",
+   "count": 358
+  },
+  {
+   "receptacle": "garbagecan",
+   "count": 238
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 56
+  }
+ ],
+ "remotecontrol": [
+  {
+   "receptacle": "coffeetable",
+   "count": 239
+  },
+  {
+   "receptacle": "sofa",
+   "count": 203
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 145
+  },
+  {
+   "receptacle": "armchair",
+   "count": 138
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 107
+  },
+  {
+   "receptacle": "drawer",
+   "count": 91
+  },
+  {
+   "receptacle": "dresser",
+   "count": 87
+  },
+  {
+   "receptacle": "tvstand",
+   "count": 77
+  },
+  {
+   "receptacle": "desk",
+   "count": 50
+  },
+  {
+   "receptacle": "shelf",
+   "count": 32
+  },
+  {
+   "receptacle": "ottoman",
+   "count": 25
+  },
+  {
+   "receptacle": "countertop",
+   "count": 13
+  }
+ ],
+ "saltshaker": [
+  {
+   "receptacle": "cabinet",
+   "count": 1073
+  },
+  {
+   "receptacle": "countertop",
+   "count": 1067
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 590
+  },
+  {
+   "receptacle": "drawer",
+   "count": 482
+  },
+  {
+   "receptacle": "shelf",
+   "count": 100
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 83
+  }
+ ],
+ "showerglass": [
+  {
+   "receptacle": "countertop",
+   "count": 22
+  },
+  {
+   "receptacle": "shelf",
+   "count": 22
+  }
+ ],
+ "sink": [
+  {
+   "receptacle": "countertop",
+   "count": 255
+  },
+  {
+   "receptacle": "sinkbasin",
+   "count": 129
+  }
+ ],
+ "soapbar": [
+  {
+   "receptacle": "countertop",
+   "count": 267
+  },
+  {
+   "receptacle": "toilet",
+   "count": 215
+  },
+  {
+   "receptacle": "sinkbasin",
+   "count": 189
+  },
+  {
+   "receptacle": "cabinet",
+   "count": 175
+  },
+  {
+   "receptacle": "drawer",
+   "count": 160
+  },
+  {
+   "receptacle": "bathtubbasin",
+   "count": 149
+  },
+  {
+   "receptacle": "garbagecan",
+   "count": 113
+  },
+  {
+   "receptacle": "shelf",
+   "count": 58
+  },
+  {
+   "receptacle": "cart",
+   "count": 28
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 25
+  }
+ ],
+ "soapbottle": [
+  {
+   "receptacle": "countertop",
+   "count": 1423
+  },
+  {
+   "receptacle": "cabinet",
+   "count": 1252
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 674
+  },
+  {
+   "receptacle": "garbagecan",
+   "count": 474
+  },
+  {
+   "receptacle": "toilet",
+   "count": 326
+  },
+  {
+   "receptacle": "shelf",
+   "count": 220
+  },
+  {
+   "receptacle": "drawer",
+   "count": 88
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 64
+  },
+  {
+   "receptacle": "dresser",
+   "count": 27
+  },
+  {
+   "receptacle": "cart",
+   "count": 23
+  }
+ ],
+ "spatula": [
+  {
+   "receptacle": "countertop",
+   "count": 1454
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 812
+  },
+  {
+   "receptacle": "drawer",
+   "count": 704
+  },
+  {
+   "receptacle": "sinkbasin",
+   "count": 279
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 23
+  },
+  {
+   "receptacle": "stoveburner",
+   "count": 3
+  }
+ ],
+ "spoon": [
+  {
+   "receptacle": "countertop",
+   "count": 1240
+  },
+  {
+   "receptacle": "drawer",
+   "count": 924
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 732
+  },
+  {
+   "receptacle": "sinkbasin",
+   "count": 359
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 68
+  },
+  {
+   "receptacle": "coffeemachine",
+   "count": 1
+  }
+ ],
+ "spraybottle": [
+  {
+   "receptacle": "countertop",
+   "count": 507
+  },
+  {
+   "receptacle": "toilet",
+   "count": 395
+  },
+  {
+   "receptacle": "cabinet",
+   "count": 295
+  },
+  {
+   "receptacle": "garbagecan",
+   "count": 217
+  },
+  {
+   "receptacle": "shelf",
+   "count": 89
+  },
+  {
+   "receptacle": "cart",
+   "count": 53
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 47
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 35
+  },
+  {
+   "receptacle": "dresser",
+   "count": 27
+  },
+  {
+   "receptacle": "drawer",
+   "count": 10
+  }
+ ],
+ "statue": [
+  {
+   "receptacle": "shelf",
+   "count": 477
+  },
+  {
+   "receptacle": "coffeetable",
+   "count": 291
+  },
+  {
+   "receptacle": "countertop",
+   "count": 238
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 231
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 213
+  },
+  {
+   "receptacle": "dresser",
+   "count": 129
+  },
+  {
+   "receptacle": "tvstand",
+   "count": 90
+  },
+  {
+   "receptacle": "desk",
+   "count": 42
+  }
+ ],
+ "teddybear": [
+  {
+   "receptacle": "bed",
+   "count": 195
+  }
+ ],
+ "television": [
+  {
+   "receptacle": "dresser",
+   "count": 166
+  },
+  {
+   "receptacle": "tvstand",
+   "count": 151
+  },
+  {
+   "receptacle": "coffeetable",
+   "count": 31
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 10
+  }
+ ],
+ "tissuebox": [
+  {
+   "receptacle": "shelf",
+   "count": 155
+  },
+  {
+   "receptacle": "coffeetable",
+   "count": 136
+  },
+  {
+   "receptacle": "drawer",
+   "count": 132
+  },
+  {
+   "receptacle": "countertop",
+   "count": 109
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 101
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 99
+  },
+  {
+   "receptacle": "desk",
+   "count": 69
+  },
+  {
+   "receptacle": "tvstand",
+   "count": 26
+  },
+  {
+   "receptacle": "cart",
+   "count": 19
+  },
+  {
+   "receptacle": "cabinet",
+   "count": 16
+  },
+  {
+   "receptacle": "toilet",
+   "count": 16
+  },
+  {
+   "receptacle": "garbagecan",
+   "count": 14
+  },
+  {
+   "receptacle": "dresser",
+   "count": 14
+  }
+ ],
+ "toiletpaper": [
+  {
+   "receptacle": "toilet",
+   "count": 324
+  },
+  {
+   "receptacle": "countertop",
+   "count": 293
+  },
+  {
+   "receptacle": "toiletpaperhanger",
+   "count": 191
+  },
+  {
+   "receptacle": "drawer",
+   "count": 175
+  },
+  {
+   "receptacle": "cabinet",
+   "count": 167
+  },
+  {
+   "receptacle": "garbagecan",
+   "count": 124
+  },
+  {
+   "receptacle": "shelf",
+   "count": 79
+  },
+  {
+   "receptacle": "dresser",
+   "count": 22
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 20
+  },
+  {
+   "receptacle": "cart",
+   "count": 20
+  },
+  {
+   "receptacle": "bathtubbasin",
+   "count": 2
+  }
+ ],
+ "tomato": [
+  {
+   "receptacle": "fridge",
+   "count": 1147
+  },
+  {
+   "receptacle": "countertop",
+   "count": 1026
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 689
+  },
+  {
+   "receptacle": "garbagecan",
+   "count": 322
+  },
+  {
+   "receptacle": "sinkbasin",
+   "count": 225
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 66
+  },
+  {
+   "receptacle": "microwave",
+   "count": 32
+  }
+ ],
+ "towel": [
+  {
+   "receptacle": "towelholder",
+   "count": 736
+  },
+  {
+   "receptacle": "countertop",
+   "count": 19
+  }
+ ],
+ "vase": [
+  {
+   "receptacle": "shelf",
+   "count": 500
+  },
+  {
+   "receptacle": "countertop",
+   "count": 225
+  },
+  {
+   "receptacle": "cabinet",
+   "count": 219
+  },
+  {
+   "receptacle": "coffeetable",
+   "count": 158
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 129
+  },
+  {
+   "receptacle": "dresser",
+   "count": 107
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 95
+  },
+  {
+   "receptacle": "tvstand",
+   "count": 38
+  },
+  {
+   "receptacle": "desk",
+   "count": 17
+  },
+  {
+   "receptacle": "safe",
+   "count": 3
+  }
+ ],
+ "watch": [
+  {
+   "receptacle": "coffeetable",
+   "count": 143
+  },
+  {
+   "receptacle": "drawer",
+   "count": 139
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 105
+  },
+  {
+   "receptacle": "dresser",
+   "count": 73
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 73
+  },
+  {
+   "receptacle": "tvstand",
+   "count": 52
+  },
+  {
+   "receptacle": "shelf",
+   "count": 49
+  },
+  {
+   "receptacle": "desk",
+   "count": 17
+  }
+ ],
+ "wateringcan": [
+  {
+   "receptacle": "coffeetable",
+   "count": 36
+  },
+  {
+   "receptacle": "shelf",
+   "count": 32
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 6
+  }
+ ],
+ "window": [
+  {
+   "receptacle": "countertop",
+   "count": 122
+  },
+  {
+   "receptacle": "shelf",
+   "count": 56
+  },
+  {
+   "receptacle": "dresser",
+   "count": 24
+  }
+ ],
+ "winebottle": [
+  {
+   "receptacle": "countertop",
+   "count": 529
+  },
+  {
+   "receptacle": "cabinet",
+   "count": 370
+  },
+  {
+   "receptacle": "diningtable",
+   "count": 346
+  },
+  {
+   "receptacle": "garbagecan",
+   "count": 133
+  },
+  {
+   "receptacle": "shelf",
+   "count": 47
+  },
+  {
+   "receptacle": "fridge",
+   "count": 20
+  },
+  {
+   "receptacle": "sidetable",
+   "count": 1
+  }
+ ]
+}
