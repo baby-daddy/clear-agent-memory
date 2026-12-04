@@ -13,7 +13,6 @@ CLEAR helps an agent recover when its actions stop advancing the task. It uses e
 | InterCodeSQL query tasks | Runs CLEAR on interactive database tasks, using execution feedback to revise a query before submission. | [InterCodeSQL](experiments/sql/README.md) |
 | CLEAR component ablation | Varies progress detection, experience adaptation and correction verification on a fixed set of ALFWorld tasks. | [Ablation runner](experiments/alfworld/ablation/run.py) |
 | WebShop implicit-stall detection | Evaluates CLEAR’s stall diagnoses on fixed shopping histories against human judgments. | [Implicit-stall experiment](experiments/webshop/offline/README.md) |
-| Cross-environment analysis | Summarizes task performance and resource costs and computes success-rate ranks across environments. | [Analysis guide](analysis/README.md) |
 
 ## Run locally
 
